@@ -12,6 +12,8 @@ assets/logo.svg       the North Island mark (also the favicon)
 rumi/index.html       Rumi | Learn Farsi: about the app and support (App Store support URL)
 rumi/privacy/         Rumi's privacy policy, English and Dutch (App Store privacy URL)
 assets/rumi/          Rumi's icon, header picture, mascots and screenshots
+assets/cyfenced/      Cyfenced's logo (from cyfenced.com); its card links to that site
+assets/tamasa/        Tamasa's app icon; no page yet (it will need support and privacy pages, like Rumi, before it goes to the App Store)
 ```
 
 ## Adding a project

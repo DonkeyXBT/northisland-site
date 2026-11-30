@@ -87,6 +87,8 @@ a.project:hover { transform: translateY(-3px); border-color: var(--accent); }
 .project p { margin: 0; color: var(--soft); }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
 .tag { font-size: 0.8rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent-strong); }
+.project .external { font-size: 0.9em; color: var(--soft); font-weight: 600; }
+.tag.soon { background: color-mix(in srgb, var(--star) 28%, transparent); color: var(--ink); }
 .project.upcoming { border-style: dashed; justify-content: center; align-items: flex-start; min-height: 210px; background: transparent; }
 .project.upcoming .mark { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; border: 2px dashed var(--line); color: var(--soft); font-size: 1.5rem; font-weight: 700; }
 @media (prefers-reduced-motion: reduce) { .project { transition: none; } a.project:hover { transform: none; } }
