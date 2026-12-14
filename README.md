@@ -14,6 +14,7 @@ rumi/privacy/         Rumi's privacy policy, English and Dutch (App Store privac
 assets/rumi/          Rumi's icon, header picture, mascots and screenshots
 assets/cyfenced/      Cyfenced's logo (from cyfenced.com); its card links to that site
 assets/tamasa/        Tamasa's app icon; no page yet (it will need support and privacy pages, like Rumi, before it goes to the App Store)
+assets/pulse/         Pulse's icon; a card only, no page and no link (the app itself is private)
 ```
 
 ## Adding a project
