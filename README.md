@@ -8,7 +8,8 @@ branch to https://northisland.nl (see `CNAME`).
 index.html            home page (Dutch): projects, about, contact
 404.html              page for unknown addresses
 assets/site.css       shared styles for every page (colours, header, cards, footer)
-assets/logo.svg       the North Island mark (also the favicon)
+assets/logo.svg       the North Island mark (also the favicon); apple-touch-icon.png is the square version
+assets/home/          the home page's hero picture (1400 and 2400 wide) and og.jpg, the picture shown when the site is shared
 rumi/index.html       Rumi | Learn Farsi: about the app and support (App Store support URL)
 rumi/privacy/         Rumi's privacy policy, English and Dutch (App Store privacy URL)
 assets/rumi/          Rumi's icon, header picture, mascots and screenshots
