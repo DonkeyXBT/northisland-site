@@ -1,39 +1,42 @@
 # northisland.nl
 
-The website of North Island: a home page with the projects, and a page per project.
-Plain HTML and one stylesheet, no build step. GitHub Pages publishes the `main`
-branch to https://northisland.nl (see `CNAME`).
+The website of North Island. GitHub Pages publishes the `main` branch to
+https://northisland.nl (see `CNAME`).
+
+Two kinds of page live here:
+
+- **The home page is a build.** `index.html`, `assets/index-*.js`, the
+  `assets/cormorant-*` fonts and `assets/still.jpg` come from the 3D river site, whose
+  source is the `site/` folder of the `northisland` project. Don't edit them here.
+- **The Rumi pages and the 404 page are plain HTML** with one stylesheet, and are
+  edited here.
 
 ```
-index.html            home page (Dutch): projects, about, contact
+index.html            home page (build)
 404.html              page for unknown addresses
-assets/site.css       shared styles for every page (colours, header, cards, footer)
+assets/index-*.js     the 3D site (build)
+assets/still.jpg      the picture shown when the site is shared (build)
+assets/site.css       styles for the Rumi pages and the 404 page
 assets/logo.svg       the North Island mark (also the favicon); apple-touch-icon.png is the square version
-assets/home/          the home page's hero picture (1400 and 2400 wide) and og.jpg, the picture shown when the site is shared
 rumi/index.html       Rumi | Learn Farsi: about the app and support (App Store support URL)
 rumi/privacy/         Rumi's privacy policy, English and Dutch (App Store privacy URL)
 assets/rumi/          Rumi's icon, header picture, mascots and screenshots
-assets/cyfenced/      Cyfenced's logo (from cyfenced.com); its card links to that site
-assets/tamasa/        Tamasa's app icon; no page yet (it will need support and privacy pages, like Rumi, before it goes to the App Store)
-assets/veiligheidcursus/  Veiligheidcursus's logo (from veiligheidcursus.com); its card links to that site
-assets/pulse/         Pulse's icon; a card only, no page and no link (the app itself is private)
 ```
 
-## Adding a project
-
-1. Make a folder for it, for example `cardgame/`, with an `index.html`. Copy
-   `rumi/index.html` as a start: keep the `<header>`, `<footer>` and the
-   `assets/site.css` link, and replace the content.
-2. Put its images in `assets/<project>/`.
-3. On the home page, copy the Rumi card (the `<a class="card project">` block in
-   `index.html`) and change the link, image, title, text and tags. Remove the dashed
-   "Volgende project" card when it is no longer needed.
-4. Commit and push to `main`; the site updates within a minute or two.
+`assets/home/`, `assets/cyfenced/`, `assets/tamasa/`, `assets/pulse/` and
+`assets/veiligheidcursus/` belonged to the previous home page and are no longer used.
 
 Do not move or rename `rumi/` or `rumi/privacy/`: App Store Connect links to them.
 
+## Updating the home page
+
+1. Change the source in `site/` (names, projects and links are in `src/config.js`) and
+   run `npm run build` there.
+2. Here, delete `assets/index-*.js`, then copy `site/dist/index.html` over `index.html`
+   and everything in `site/dist/assets/` into `assets/`. Leave the other files alone.
+3. Commit and push to `main`; the site updates within a minute or two.
+
 ## Previewing
 
-Open the folder with any static server, for example `python3 -m http.server 8000`,
-and go to http://localhost:8000. (Opening the files directly breaks the links that
-start with `/`.)
+Run `python3 -m http.server 8000` in this folder and go to http://localhost:8000.
+(Opening the Rumi pages directly breaks the links that start with `/`.)
