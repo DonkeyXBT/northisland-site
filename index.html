@@ -1,23 +1,268 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>North Island</title>
-<meta name="description" content="North Island is a small Dutch company with its own projects: Cyfenced, Rumi, Tamasa, Pulse and Veiligheidcursus. Travel the river and see the work.">
-<meta name="theme-color" content="#070b16">
-<meta property="og:type" content="website">
-<meta property="og:title" content="North Island">
-<meta property="og:description" content="Travel the river and see the work.">
-<meta property="og:image" content="https://northisland.nl/assets/still.jpg">
-<link rel="icon" href="./assets/logo.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
-  <script defer src="./assets/index-3ZteGOhE.js"></script>
-</head>
-<body>
-<canvas id="river" aria-hidden="true"></canvas>
-<div id="loader" role="status" aria-label="Loading"><b></b><span><i></i></span></div>
-<div id="app"></div>
-<noscript><style>#loader{display:none}</style><p class="plain">North Island makes Cyfenced, Rumi, Tamasa, Pulse and Veiligheidcursus. This site needs JavaScript. You can write to <a href="mailto:davey@northisland.nl">davey@northisland.nl</a>.</p></noscript>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>North Island — Software, Cybersecurity &amp; Trade</title>
+    <meta
+      name="description"
+      content="Buy and sell sought-after goods directly with North Island. Explore our Microsoft 365 security services, language apps and exam training."
+    />
+    <meta name="theme-color" content="#e9f6ff" />
+    <meta
+      property="og:image"
+      content="https://northisland.nl/studio/island.webp"
+    />
+    <link rel="icon" href="./studio/north.svg" />
+    <script defer src="./assets/index-DrGWRtPD.js"></script>
+  </head>
+  <body id="top">
+    <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+      <symbol id="out" viewBox="0 0 24 24">
+        <path d="M5 19 19 5M6 5h13v13" />
+      </symbol>
+      <symbol id="down" viewBox="0 0 24 24">
+        <path d="M12 2v19m-8-8 8 8 8-8" />
+      </symbol>
+      <symbol id="grid" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="7" height="7" rx="1" />
+        <rect x="14" y="3" width="7" height="7" rx="1" />
+        <rect x="3" y="14" width="7" height="7" rx="1" />
+        <rect x="14" y="14" width="7" height="7" rx="1" />
+      </symbol>
+      <symbol id="list" viewBox="0 0 24 24">
+        <path d="M3 5h2m4 0h12M3 12h2m4 0h12M3 19h2m4 0h12" />
+      </symbol>
+    </svg>
+    <div class="sky">
+      <header class="wrap">
+        <a class="brand" href="#top"
+          ><img src="./studio/north.svg" alt="" />North Island</a
+        >
+        <nav id="links">
+          <a href="#work">Software</a><a href="#trade">Buy &amp; sell</a
+          ><a href="./blog/">Blog</a><a href="#about">About us</a>
+        </nav>
+        <a class="button" href="#contact"
+          >Get in touch <svg><use href="#out" /></svg
+        ></a>
+        <button
+          id="menu"
+          aria-label="Toggle navigation"
+          aria-controls="links"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20" /></svg>
+        </button>
+      </header>
+      <section class="hero wrap" aria-labelledby="intro">
+        <div class="copy">
+          <p class="eyebrow">
+            <span class="flag"></span> Independent Dutch company
+          </p>
+          <h1 id="intro">Software &amp;<br /><em>trade.</em></h1>
+          <p class="lead">
+            We build learning apps and protect businesses on Microsoft 365. We
+            also buy and sell sought-after goods, so you can deal directly with
+            North Island.
+          </p>
+          <div class="actions">
+            <a class="button" href="#work"
+              >Our software <svg><use href="#down" /></svg
+            ></a>
+            <a class="button secondary" href="#trade"
+              >Buy &amp; sell <svg><use href="#down" /></svg
+            ></a>
+          </div>
+        </div>
+        <div class="island" role="group" aria-label="Jump to a product">
+          <img
+            class="land"
+            fetchpriority="high"
+            src="./studio/island.webp"
+            alt="A windswept island with a red and white lighthouse"
+          />
+          <a href="#cyfenced" class="pin cyber"
+            ><img src="./studio/cyfenced.svg" alt="" />Cyfenced</a
+          >
+          <a href="#rumi" class="pin rumi"
+            ><img src="./studio/rumi.jpg" alt="" />Rumi</a
+          >
+          <a href="#veiligheidcursus" class="pin exam"
+            ><img
+              src="./studio/veiligheidcursus.svg"
+              alt=""
+            />Veiligheidcursus</a
+          >
+        </div>
+      </section>
+    </div>
+    <main class="wrap">
+      <section id="work">
+        <div class="heading">
+          <h2>Our software</h2>
+          <div class="switch" role="group" aria-label="Product layout">
+            <button aria-label="Grid view" aria-pressed="true">
+              <svg><use href="#grid" /></svg></button
+            ><button aria-label="List view" aria-pressed="false">
+              <svg><use href="#list" /></svg>
+            </button>
+          </div>
+        </div>
+        <div class="products">
+          <article id="cyfenced">
+            <div class="art"><img src="./studio/shield.webp" alt="" /></div>
+            <div>
+              <div class="title">
+                <img src="./studio/cyfenced.svg" alt="" />
+                <h3>Cyfenced</h3>
+              </div>
+              <h4>Microsoft 365 security for businesses</h4>
+              <p>
+                Cyfenced monitors Microsoft 365 around the clock, investigates
+                threats and responds to incidents. We also help teams prepare
+                for Copilot and work through NIS2 and ISO 27001 requirements.
+              </p>
+              <a href="https://www.cyfenced.com"
+                >Visit Cyfenced <svg><use href="#out" /></svg
+              ></a>
+            </div>
+          </article>
+          <article id="rumi">
+            <div class="art">
+              <img src="./studio/hero.jpg" alt="" /><img
+                class="guides"
+                src="./studio/mascots.png"
+                alt="Bābā and Bibi"
+              />
+            </div>
+            <div>
+              <div class="title">
+                <img src="./studio/rumi.jpg" alt="" />
+                <h3>Rumi</h3>
+              </div>
+              <h4>Farsi and Dari lessons for iPhone</h4>
+              <p>
+                Learn the Farsi spoken in Tehran or the Dari spoken in
+                Afghanistan. Follow Bābā and Bibi along a caravan route,
+                starting with your first letter. Lessons need no account and
+                have no ads or tracking.
+              </p>
+              <a href="./rumi/"
+                >Explore Rumi <svg><use href="#out" /></svg
+              ></a>
+            </div>
+          </article>
+          <article id="veiligheidcursus">
+            <div class="art"><img src="./studio/helmet.webp" alt="" /></div>
+            <div>
+              <div class="title">
+                <img src="./studio/veiligheidcursus.svg" alt="" />
+                <h3>Veiligheidcursus</h3>
+              </div>
+              <h4>Free training for the Dutch R-DLP exam</h4>
+              <p>
+                Preparing to supervise work on contaminated soil? Study the CROW
+                400 guidelines with a step-by-step plan, practice questions,
+                flashcards and exercises based on situations in the field.
+              </p>
+              <a href="https://veiligheidcursus.com"
+                >Start studying <svg><use href="#out" /></svg
+              ></a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="trade" aria-labelledby="trade-title">
+        <h2 id="trade-title">Buy &amp; sell with North Island</h2>
+        <div class="trade-options">
+          <article>
+            <h3>Looking for a hard-to-find item?</h3>
+            <p>
+              Tell us what you’re after, including the model, size or edition if
+              relevant. We’ll confirm whether we have it and what it costs.
+            </p>
+            <a
+              href="mailto:davey@northisland.nl?subject=Buying%20from%20North%20Island&amp;body=Hi%20Davey%2C%0A%0AI%27m%20looking%20for%3A%20%0ASpecifications%3A%20%0A%0ACould%20you%20confirm%20availability%20and%20price%3F"
+              >Ask about availability <svg><use href="#out" /></svg
+            ></a>
+          </article>
+          <article>
+            <h3>Have something to sell?</h3>
+            <p>
+              Email us a description, photos, the item’s condition and your
+              asking price. We’ll let you know if it’s something we’re
+              interested in buying.
+            </p>
+            <a
+              href="mailto:davey@northisland.nl?subject=Selling%20to%20North%20Island&amp;body=Hi%20Davey%2C%0A%0AI%27d%20like%20to%20sell%3A%20%0ACondition%3A%20%0AAsking%20price%3A%20"
+              >Offer an item <svg><use href="#out" /></svg
+            ></a>
+          </article>
+        </div>
+      </section>
+      <section id="lab">
+        <h2>In the lab</h2>
+        <article>
+          <div class="title">
+            <img src="./studio/tamasa.jpg" alt="" />
+            <h3>Tamasa</h3>
+          </div>
+          <p>
+            An IPTV player for iPhone, iPad, Mac and Apple TV. Bring your own
+            M3U or Xtream Codes playlist to watch live TV, films and series.
+            Channels aren’t included.
+          </p>
+          <span>Coming soon</span>
+        </article>
+        <article>
+          <div class="title">
+            <img src="./studio/pulse.png" alt="" />
+            <h3>Pulse</h3>
+          </div>
+          <p>
+            A private dashboard we built for ourselves to see how sleep and
+            recovery affect training. It brings our health data, training plan
+            and AI coach together in one web app.
+          </p>
+          <span>Internal tool</span>
+        </article>
+      </section>
+      <section id="about">
+        <h2>About North Island</h2>
+        <div>
+          <p>
+            Davey Sprenger founded North Island in the Netherlands. Today we
+            develop software and trade in sought-after goods.
+          </p>
+          <p>
+            We design, build and support our own apps and services. When you buy
+            or sell goods with us, you deal with North Island directly, from the
+            first question about an item to agreeing on a price.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <h2>Get in touch</h2>
+        <p>
+          Have a software question or an item to buy or sell? Write to Davey in
+          English or Dutch.
+        </p>
+        <a class="email" href="mailto:davey@northisland.nl"
+          >davey@northisland.nl <svg><use href="#out" /></svg
+        ></a>
+        <div class="end">
+          <a class="brand" href="#top"
+            ><img src="./studio/north.svg" alt="" />North Island</a
+          ><a href="./rumi/#support">Rumi support</a
+          ><a href="./rumi/privacy/">Rumi privacy</a
+          ><a href="#top"
+            >Back to top <svg><use href="#down" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>

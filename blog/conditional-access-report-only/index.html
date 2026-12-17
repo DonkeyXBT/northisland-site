@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>What a report-only failure means in Microsoft Entra · North Island</title>
+    <meta
+      name="description" content="A user signs in successfully, but a Conditional Access policy reports a failure. Here’s how to read those two results together."
+    />
+    <meta name="theme-color" content="#e9f6ff" />
+    <meta
+      property="og:image"
+      content="https://northisland.nl/studio/island.webp"
+    />
+    <link rel="icon" href="/studio/north.svg" />
+    <script defer src="/assets/index-DrGWRtPD.js"></script>
+  <link rel="canonical" href="https://northisland.nl/blog/conditional-access-report-only/"></head>
+  <body id="top">
+    <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+      <symbol id="out" viewBox="0 0 24 24">
+        <path d="M5 19 19 5M6 5h13v13" />
+      </symbol>
+      <symbol id="down" viewBox="0 0 24 24">
+        <path d="M12 2v19m-8-8 8 8 8-8" />
+      </symbol>
+      <symbol id="grid" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="7" height="7" rx="1" />
+        <rect x="14" y="3" width="7" height="7" rx="1" />
+        <rect x="3" y="14" width="7" height="7" rx="1" />
+        <rect x="14" y="14" width="7" height="7" rx="1" />
+      </symbol>
+      <symbol id="list" viewBox="0 0 24 24">
+        <path d="M3 5h2m4 0h12M3 12h2m4 0h12M3 19h2m4 0h12" />
+      </symbol>
+    </svg>
+    <div class="sky">
+      <header class="wrap">
+        <a class="brand" href="/"
+          ><img src="/studio/north.svg" alt="" />North Island</a
+        >
+        <nav id="links">
+          <a href="/#work">Software</a><a href="/#trade">Buy &amp; sell</a
+          ><a aria-current="page" href="/blog/">Blog</a><a href="/#about">About us</a>
+        </nav>
+        <a class="button" href="#contact"
+          >Get in touch <svg><use href="#out" /></svg
+        ></a>
+        <button
+          id="menu"
+          aria-label="Toggle navigation"
+          aria-controls="links"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20" /></svg>
+        </button>
+      </header>
+      </div><main><div class="wrap reading"><a href="/blog/">← All posts</a><article class="prose"><p class="eyebrow">Microsoft Security</p><h1>What a report-only failure means in Microsoft Entra</h1><p class="meta">North Island · <time datetime="2026-12-17">17 December 2026</time> · 2 min read</p><p class="standfirst">A user signs in successfully, but a Conditional Access policy reports a failure. Here’s how to read those two results together.</p><p>Imagine you’re testing a policy that requires a compliant device to open a Microsoft 365 app. Someone opens the app on a personal laptop. The sign-in succeeds. In the same event, your new policy shows <strong>Report-only: Failure</strong>. Did Microsoft Entra ignore the policy?</p>
+<h2>Two results, two questions</h2>
+<p>The sign-in status tells you what happened. The report-only result tells you how a specific policy evaluated that request. In this example the laptop didn’t meet the device requirement, but the test policy didn’t enforce it. That’s why both results can be correct.</p>
+<h2>Read one event before counting failures</h2>
+<ol>
+<li>In the sign-in logs, find the event for the user, time and application you’re investigating.</li>
+<li>Open the <strong>Report-only</strong> tab and find the policy by name. Check which requirement wasn’t met.</li>
+<li>Compare it with a sign-in to the same app from a known compliant device. Look for differences in device information and policy scope.</li>
+</ol>
+<p>A result of <strong>Not applied</strong> is different. The sign-in didn’t match the policy conditions, or an exclusion applied. It doesn’t tell you the device passed the check.</p>
+<h2>One caveat for device checks</h2>
+<p>Microsoft notes that a compliant-device check can still trigger certificate selection prompts on macOS, iOS and Android in report-only mode. Consider that user experience when planning a test.</p>
+<p>For the result definitions and platform caveats, see <a href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-report-only">Microsoft Learn’s guide to evaluating Conditional Access policies</a>.</p>
+</article><a href="/blog/">← All posts</a></div></main>
+    <footer id="contact">
+      <div class="wrap">
+        <h2>Get in touch</h2>
+        <p>
+          Have a software question or an item to buy or sell? Write to Davey in
+          English or Dutch.
+        </p>
+        <a class="email" href="mailto:davey@northisland.nl"
+          >davey@northisland.nl <svg><use href="#out" /></svg
+        ></a>
+        <div class="end">
+          <a class="brand" href="/"
+            ><img src="/studio/north.svg" alt="" />North Island</a
+          ><a href="/rumi/#support">Rumi support</a
+          ><a href="/rumi/privacy/">Rumi privacy</a
+          ><a href="#top"
+            >Back to top <svg><use href="#down" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
