@@ -3,18 +3,24 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>What a report-only failure means in Microsoft Entra · North Island</title>
-    <meta
-      name="description" content="A user signs in successfully, but a Conditional Access policy reports a failure. Here’s how to read those two results together."
-    />
     <meta name="theme-color" content="#e9f6ff" />
-    <meta
-      property="og:image"
-      content="https://northisland.nl/studio/island.webp"
-    />
+    <title>What a report-only failure means in Microsoft Entra · North Island</title>
+    <meta name="description" content="A user signs in successfully, but a Conditional Access policy reports a failure. Here’s how to read those two results together.">
+    <link rel="canonical" href="https://northisland.nl/blog/conditional-access-report-only/">
+    <meta name="robots" content="max-image-preview:large">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:site_name" content="North Island">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="What a report-only failure means in Microsoft Entra · North Island">
+    <meta property="og:description" content="A user signs in successfully, but a Conditional Access policy reports a failure. Here’s how to read those two results together.">
+    <meta property="og:url" content="https://northisland.nl/blog/conditional-access-report-only/">
+    <meta property="og:image" content="https://northisland.nl/studio/shield.webp">
+    <meta property="article:published_time" content="2026-12-17">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://northisland.nl/#organization","name":"North Island","url":"https://northisland.nl/","email":"davey@northisland.nl","founder":{"@type":"Person","name":"Davey Sprenger"},"logo":"https://northisland.nl/studio/north.svg","address":{"@type":"PostalAddress","addressCountry":"NL"}},{"@type":"WebSite","@id":"https://northisland.nl/#website","url":"https://northisland.nl/","name":"North Island","publisher":{"@id":"https://northisland.nl/#organization"}},{"@type":"WebPage","@id":"https://northisland.nl/blog/conditional-access-report-only/#page","url":"https://northisland.nl/blog/conditional-access-report-only/","name":"What a report-only failure means in Microsoft Entra · North Island","description":"A user signs in successfully, but a Conditional Access policy reports a failure. Here’s how to read those two results together.","inLanguage":"en","isPartOf":{"@id":"https://northisland.nl/#website"},"publisher":{"@id":"https://northisland.nl/#organization"},"image":"https://northisland.nl/studio/shield.webp"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"North Island","item":"https://northisland.nl/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://northisland.nl/blog/"},{"@type":"ListItem","position":3,"name":"What a report-only failure means in Microsoft Entra","item":"https://northisland.nl/blog/conditional-access-report-only/"}]},{"@type":"BlogPosting","headline":"What a report-only failure means in Microsoft Entra","description":"A user signs in successfully, but a Conditional Access policy reports a failure. Here’s how to read those two results together.","datePublished":"2026-12-17","articleSection":"Microsoft Security","author":{"@id":"https://northisland.nl/#organization"},"publisher":{"@id":"https://northisland.nl/#organization"},"mainEntityOfPage":{"@id":"https://northisland.nl/blog/conditional-access-report-only/#page"},"url":"https://northisland.nl/blog/conditional-access-report-only/","image":"https://northisland.nl/studio/shield.webp","inLanguage":"en"}]}</script>
     <link rel="icon" href="/studio/north.svg" />
-    <script defer src="/assets/index-DrGWRtPD.js"></script>
-  <link rel="canonical" href="https://northisland.nl/blog/conditional-access-report-only/"></head>
+    <script type="module" crossorigin src="/assets/index-DXZvccik.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DVIJKgMm.css">
+  </head>
   <body id="top">
     <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
       <symbol id="out" viewBox="0 0 24 24">
@@ -40,7 +46,8 @@
         >
         <nav id="links">
           <a href="/#work">Software</a><a href="/#trade">Buy &amp; sell</a
-          ><a aria-current="page" href="/blog/">Blog</a><a href="/#about">About us</a>
+          ><a href="/security/">Security</a><a aria-current="page" href="/blog/">Blog</a
+          ><a href="/#about">About us</a>
         </nav>
         <a class="button" href="#contact"
           >Get in touch <svg><use href="#out" /></svg
@@ -54,7 +61,7 @@
           <svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20" /></svg>
         </button>
       </header>
-      </div><main><div class="wrap reading"><a href="/blog/">← All posts</a><article class="prose"><p class="eyebrow">Microsoft Security</p><h1>What a report-only failure means in Microsoft Entra</h1><p class="meta">North Island · <time datetime="2026-12-17">17 December 2026</time> · 2 min read</p><p class="standfirst">A user signs in successfully, but a Conditional Access policy reports a failure. Here’s how to read those two results together.</p><p>Imagine you’re testing a policy that requires a compliant device to open a Microsoft 365 app. Someone opens the app on a personal laptop. The sign-in succeeds. In the same event, your new policy shows <strong>Report-only: Failure</strong>. Did Microsoft Entra ignore the policy?</p>
+      </div><main><div class="wrap reading"><a href="/security/">← Microsoft Security</a><article class="prose"><p class="eyebrow">Microsoft Security</p><h1>What a report-only failure means in Microsoft Entra</h1><p class="meta">North Island · <time datetime="2026-12-17">17 December 2026</time> · 2 min read</p><p class="standfirst">A user signs in successfully, but a Conditional Access policy reports a failure. Here’s how to read those two results together.</p><p>Imagine you’re testing a policy that requires a compliant device to open a Microsoft 365 app. Someone opens the app on a personal laptop. The sign-in succeeds. In the same event, your new policy shows <strong>Report-only: Failure</strong>. Did Microsoft Entra ignore the policy?</p>
 <h2>Two results, two questions</h2>
 <p>The sign-in status tells you what happened. The report-only result tells you how a specific policy evaluated that request. In this example the laptop didn’t meet the device requirement, but the test policy didn’t enforce it. That’s why both results can be correct.</p>
 <h2>Read one event before counting failures</h2>
@@ -81,6 +88,7 @@
         <div class="end">
           <a class="brand" href="/"
             ><img src="/studio/north.svg" alt="" />North Island</a
+          ><a href="/product-request/">Find a product</a
           ><a href="/rumi/#support">Rumi support</a
           ><a href="/rumi/privacy/">Rumi privacy</a
           ><a href="#top"
