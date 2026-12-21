@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect width="24" height="24" rx="4.5" fill="#3d6fb5"/><g transform="translate(12,12) scale(1.03) translate(-12,-12.9)"><path d="M7 19.5V10.5a5 5 0 0 1 10 0v9" fill="none" stroke="#ffffff" stroke-width="2"/><rect x="4" y="19.3" width="16" height="2" rx="1" fill="#ffffff"/><rect x="8.9" y="14.4" width="5.4" height="4.9" rx="0.6" fill="#ffffff" opacity="0.85"/><rect x="11.2" y="10.9" width="3.9" height="3.1" rx="0.6" fill="#ffffff" opacity="0.65"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="1024" height="1024" role="img" aria-label="Backroom">
+  <rect id="tile" width="128" height="128" rx="28" fill="#2045DB"/>
+  <g id="parcel" fill="#FFFFFF">
+    <path id="lid" fill="#59F1B7" d="M25 35.5 60.5 18q3.5-1.75 7 0L79 23.75 39 43.5l-14-6q-2-1 0-2Zm22 12L87 27.75l16 8q2 1 0 2L66 55.5q-2 1-4 0Z"/>
+    <path id="box" d="M22 42q0-1.5 1.5-.75L39 49v12q0 1 .9 1.45l6 3q1.1.55 1.1-.7V53l14 7v48L25.5 90.25Q22 88.5 22 84Z"/>
+    <path id="letter-b" fill-rule="evenodd" transform="translate(66 60) skewY(-26.565)" d="M0 0H24C34 0 39 4.5 39 12.5c0 5-2.5 8.5-7 10.5 6 1.4 9 5.2 9 11.5C41 43 34.5 48 24 48H0ZM12 10v9h10q5 0 5-4.5T22 10ZM12 28v10h11q5.5 0 5.5-5T23 28Z"/>
+  </g>
+</svg>
