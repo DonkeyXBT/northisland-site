@@ -20,13 +20,14 @@ assets/site.css       styles for the Rumi pages and the 404 page
 assets/logo.svg       the North Island mark (also the favicon); apple-touch-icon.png is the square version
 rumi/index.html       Rumi | Learn Farsi: about the app and support (App Store support URL)
 rumi/privacy/         Rumi's privacy policy, English and Dutch (App Store privacy URL)
+backroom/privacy/     Backroom's privacy policy, English and Dutch (App Store privacy URL; a build)
 assets/rumi/          Rumi's icon, header picture, mascots and screenshots
 ```
 
 `assets/home/`, `assets/cyfenced/`, `assets/tamasa/`, `assets/pulse/` and
 `assets/veiligheidcursus/` belonged to the previous home page and are no longer used.
 
-Do not move or rename `rumi/` or `rumi/privacy/`: App Store Connect links to them.
+Do not move or rename `rumi/`, `rumi/privacy/` or `backroom/privacy/`: App Store Connect links to them.
 
 ## Updating the home page
 
